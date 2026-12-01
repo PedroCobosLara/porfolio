@@ -10,6 +10,8 @@ Abre la carpeta en VS Code y utiliza Live Server, o abre index.html directamente
 - Proyectos: modifica el array projects de assets/app.js. Las vistas son ilustraciones con datos ficticios, no capturas. Comprueba los enlaces de publicación y repositorios; no se han verificado en directo. Motos Huesca no tiene enlace porque no se ha facilitado uno.
 - Historia: edita index.html.
 
+## Publicar
+Crea el repositorio PedroCobosLara.github.io (si no existe). Sube el contenido de esta carpeta, con index.html en la raíz. En Settings > Pages elige Deploy from a branch, main, / (root). Deja Custom domain vacío. Espera la publicación y visita https://pedrocoboslara.github.io/.
 
 ## Accesibilidad
 Navegación por teclado, enlaces semánticos, modo claro/oscuro persistente y respeto de prefers-reduced-motion. No se requiere GSAP: las animaciones usan CSS e IntersectionObserver.
@@ -37,3 +39,6 @@ Animaciones de entrada repetibles al volver al viewport, hover 3D reforzado y tr
 
 ## V8
 Línea temporal alineada con el primer punto y movimiento 3D moderado (10 px, 7°/8,5°, escala 1,018).
+
+### V9 — móvil y compatibilidad
+Diseño adaptable desde 320 px, navegación táctil en dos filas, tarjetas en una columna, campos de 16 px para evitar el zoom automático de iOS, áreas táctiles amplias, prefijos WebKit y alternativas a color-mix. Los efectos de inclinación se reservan al ratón; se mantienen las animaciones de entrada y transiciones. Se recomienda Chrome, Brave y Safari actualizados.
