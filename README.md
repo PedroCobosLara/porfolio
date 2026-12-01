@@ -1,5 +1,5 @@
 # Pedro Cobos Lara — Portfolio
-Portfolio estático en HTML, CSS y JavaScript, sin dependencias externas. Compatible con Windows, Linux y GitHub Pages.
+Portfolio estático en HTML, CSS y JavaScript, sin dependencias externas. Compatible con Windows, Linux y GitHub Pages. https://pedrocoboslara.github.io/porfolio/
 
 ## Ejecutar
 Abre la carpeta en VS Code y utiliza Live Server, o abre index.html directamente.
@@ -10,7 +10,6 @@ Abre la carpeta en VS Code y utiliza Live Server, o abre index.html directamente
 - Proyectos: modifica el array projects de assets/app.js. Las vistas son ilustraciones con datos ficticios, no capturas. Comprueba los enlaces de publicación y repositorios; no se han verificado en directo. Motos Huesca no tiene enlace porque no se ha facilitado uno.
 - Historia: edita index.html.
 
-https://pedrocoboslara.github.io/porfolio/
 
 ## Accesibilidad
 Navegación por teclado, enlaces semánticos, modo claro/oscuro persistente y respeto de prefers-reduced-motion. No se requiere GSAP: las animaciones usan CSS e IntersectionObserver.
