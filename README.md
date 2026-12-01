@@ -1,0 +1,23 @@
+# Pedro Cobos Lara — Portfolio
+Portfolio estático en HTML, CSS y JavaScript, sin dependencias externas. Compatible con Windows, Linux y GitHub Pages.
+
+## Ejecutar
+Abre la carpeta en VS Code y utiliza Live Server, o abre index.html directamente.
+
+## Personalizar
+- Fotografía: se utiliza el avatar público de GitHub de PedroCobosLara, con un SVG local de respaldo si no se puede cargar.
+- Contacto: revisa los enlaces de correo, teléfono y LinkedIn en index.html antes de publicar. Son públicos.
+- Proyectos: modifica el array projects de assets/app.js. Las vistas son ilustraciones con datos ficticios, no capturas. Comprueba los enlaces de publicación y repositorios; no se han verificado en directo. Motos Huesca no tiene enlace porque no se ha facilitado uno.
+- Historia: edita index.html.
+
+## Publicar
+Crea el repositorio PedroCobosLara.github.io (si no existe). Sube el contenido de esta carpeta, con index.html en la raíz. En Settings > Pages elige Deploy from a branch, main, / (root). Deja Custom domain vacío. Espera la publicación y visita https://pedrocoboslara.github.io/.
+
+## Accesibilidad
+Navegación por teclado, enlaces semánticos, modo claro/oscuro persistente y respeto de prefers-reduced-motion. No se requiere GSAP: las animaciones usan CSS e IntersectionObserver.
+
+## Otros proyectos automáticos
+La API pública de GitHub carga los repositorios del usuario PedroCobosLara al abrir la web, con paginación y orden por actualización. Se excluyen los tres destacados, el repositorio del portfolio principal y el README de perfil. Se incluyen forks y archivados públicos. El enlace Ver web solo aparece si el repositorio tiene una URL de sitio configurada. No se necesitan tokens. GitHub limita las peticiones anónimas; si falla la carga, aparece un botón para reintentar y un enlace al perfil.
+
+## Archivo de proyectos
+La portada muestra hasta tres repositorios adicionales por fecha de creación. proyectos.html muestra todos los repositorios públicos salvo los repositorios de perfil y portfolio, con búsqueda y ordenación. Las vistas destacadas son ilustraciones HTML/CSS con datos ficticios, no capturas.
