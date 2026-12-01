@@ -21,3 +21,9 @@ La API pública de GitHub carga los repositorios del usuario PedroCobosLara al a
 
 ## Archivo de proyectos
 La portada muestra hasta tres repositorios adicionales por fecha de creación. proyectos.html muestra todos los repositorios públicos salvo los repositorios de perfil y portfolio, con búsqueda y ordenación. Las vistas destacadas son ilustraciones HTML/CSS con datos ficticios, no capturas.
+
+## Animaciones cinematográficas
+La capa `assets/motion.css` y `assets/motion.js` añade entrada letra a letra, órbitas, parallax, línea temporal progresiva, gráficos animados, iluminación y perspectiva de tarjetas, navegación activa y entradas escalonadas del catálogo. El botón II permite detener las animaciones y guarda la preferencia. También se respeta `prefers-reduced-motion` del sistema. No requiere librerías externas.
+
+## Revisión visual y GitHub
+Iconos de contacto, órbitas 3D y degradados reforzados. La API pública pagina por número, muestra errores HTTP y no oculta tarjetas cargadas tras animaciones.
