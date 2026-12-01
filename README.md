@@ -27,3 +27,15 @@ La capa `assets/motion.css` y `assets/motion.js` añade entrada letra a letra, �
 
 ## Revisión visual y GitHub
 Iconos de contacto, órbitas 3D y degradados reforzados. La API pública pagina por número, muestra errores HTTP y no oculta tarjetas cargadas tras animaciones.
+
+## V5
+Selector personalizado con teclado y transición de tema de 3 segundos; respeta movimiento reducido.
+
+## V6
+Perfil de desarrollador web junior, avatar sin marco rojo exterior y tarjetas de repositorios con inclinación 3D y elevación al pasar el ratón. Se respeta la preferencia de movimiento reducido.
+
+## V7
+Animaciones de entrada repetibles al volver al viewport, hover 3D reforzado y transición de navegación entre index.html y proyectos.html. Respeta movimiento reducido y el botón de pausa.
+
+## V8
+Línea temporal alineada con el primer punto y movimiento 3D moderado (10 px, 7°/8,5°, escala 1,018).
